@@ -1,14 +1,13 @@
-# 🤖 Automações em Python
+# Automações em Python
 
-Projetos de automação de tarefas repetitivas com Python.
+Projetos que tiram trabalho repetido da mão das pessoas.
 
-## 📂 Projetos
+| Projeto | O que faz | Feito com |
+| --- | --- | --- |
+| [Upload no Salesforce](./upload-salesforce) | Sobe arquivos pela tela quando não havia integração | Python, Selenium, PyOTP |
+| [Previsão de atendimento](./previsao-atendimento) | Junta planilhas de várias empresas em uma base única para o Power BI | Python, pandas |
+| [Busca de vagas](./automacao-linkedin) | Junta as vagas de um cargo e cidade numa planilha, para priorizar as que mais combinam com o perfil | Python, Selenium, OpenPyXL |
 
-### 🔎 [Automação de Busca de Vagas no LinkedIn](./automacao-linkedin)
-Faz login, pesquisa vagas por cargo e cidade, percorre as páginas de resultado e salva os links em uma planilha Excel para triagem posterior.
-
-**Stack:** Python, Selenium, OpenPyXL
-
-## 👤 Autor
+Os dois primeiros nasceram no trabalho. Aqui os dados e os nomes são de exemplo.
 
 [Laércio Moreira](https://www.linkedin.com/in/laerciomoreira96)

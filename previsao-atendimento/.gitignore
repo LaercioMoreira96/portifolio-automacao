@@ -1,0 +1,4 @@
+# dados e resultados não vão para o Git
+dados/
+*.xlsx
+__pycache__/
